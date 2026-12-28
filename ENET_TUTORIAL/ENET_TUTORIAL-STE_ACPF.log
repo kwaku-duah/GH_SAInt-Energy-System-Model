@@ -1,0 +1,18 @@
+2026-12-27 18:19:32 [INFO] SAInt 3.9.11.9 - Starting SteadyACPF simulation at 27/12/2026 18:19
+2026-12-27 18:19:40 [INFO] Scenario STE_ACPF of type SteadyACPF
+2026-12-27 18:19:42 [INFO] Active Power Compensation Mode: PART
+2026-12-27 18:19:42 [INFO] Voltage Control Mode: Normal
+2026-12-27 18:19:42 [INFO] Switch Participation: False
+2026-12-27 18:19:42 [INFO] Light Loading: No
+2026-12-27 18:19:42 [INFO] Flat start: ENO.%.VM = 1 [p.u] | ENO.%.VA = 0 [deg]
+2026-12-27 18:19:44 [INFO] There are 1 isolated network area(s).
+2026-12-27 18:19:44 [INFO] Meshed (isolated area with 5 Node(s), 4 External(s) and ENO.NODE0 setting voltage angle) total generation range 120 [MW] -- 580 [MW] , total demand 250 [MW]
+2026-12-27 18:19:44 [INFO] Active are 5 Nodes, 5 Lines, 0 Transformers, 3 Generators, 0 Storages, 0 Shunts, 1 Demands, 0 Pumped hydro storages And 0 Prosumers.
+2026-12-27 18:19:48 [INFO] TimeStep = 0 | Iteration = 0 | Residual (*) = 1.6576E-01 | QLimitViolations = 0 | QLimitSwitches = 0 | TapSwitches = 0 | ShuntLevelSwitches 0 | ShuntLevelCommits 0
+2026-12-27 18:19:48 [INFO] TimeStep = 0 | Iteration = 1 | Residual  = 1.6576E-01 | QLimitViolations = 0 | QLimitSwitches = 0 | TapSwitches = 0 | ShuntLevelSwitches 0 | ShuntLevelCommits 0
+2026-12-27 18:19:48 [INFO] TimeStep = 0 | Iteration = 2 | Residual  = 5.3518E-04 | QLimitViolations = 0 | QLimitSwitches = 0 | TapSwitches = 0 | ShuntLevelSwitches 0 | ShuntLevelCommits 0
+2026-12-27 18:19:48 [INFO] TimeStep = 0 | Iteration = 3 | Residual  = 5.0126E-09 | QLimitViolations = 0 | QLimitSwitches = 0 | TapSwitches = 0 | ShuntLevelSwitches 0 | ShuntLevelCommits 0
+2026-12-27 18:19:48 [INFO] All time steps converged successfully.
+2026-12-27 18:19:49 [INFO] Simulation with 1 timesteps.
+2026-12-27 18:19:49 [INFO] Total computing time [sec]: 9.401
+2026-12-27 18:19:49 [INFO] SteadyACPF simulation completed.

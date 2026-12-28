@@ -1,0 +1,82 @@
+<?xml version="1.0"?>
+<NetworkInfo xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" UID="e921abac06494227a4d838da1f7d24ca" Name="ENET_TUTORIAL" Alias="" Info="" CoreModelUID="981f6919061b4ea8b2f584f451aaf4e3" Version="3.9.11.9" CoordinateSystem="Cartesian" TimeModified="2026-12-28T12:50:13.0254763+00:00">
+  <Labels />
+  <Nodes>
+    <NodeObjectInfo UID="6fca85a883d242489da4d5ce307e410d" Name="NODE0" Alias="" Info="" CoreModelUID="1e177027d627493a8e84302ef5ffae2d" Visible="true" FillARGB="0">
+      <Labels>
+        <LabelInfo xsi:type="ObjectLabelInfo" UID="73092de1cc0c426ea7b358fcc229f97f" Name="ENO.NODE0.Label_0" X="9984" Y="-69632" Width="389" Height="70" XLOFF="39" YLOFF="272" KeepAspectRatio="false" Visible="true" showIcons="false" LabelType="Text" LabelInfo="Name:{this.Name},IT{this.IT},PL:{this.PL},QL:{this.QL},LLI:{this.LLI},LLS:{this.LLS}" LabelFontARGB="0" ReferenceObjectUID="6fca85a883d242489da4d5ce307e410d" />
+        <LabelInfo xsi:type="ObjectLabelInfo" UID="c94c511063d447538ea805346a91f55c" Name="ENO.NODE0.Label_1" X="-72960" Y="3840" Width="286" Height="70" XLOFF="-285" YLOFF="-15" KeepAspectRatio="false" Visible="true" showIcons="false" LabelType="Text" LabelInfo="Name:{this.Name}, VPU{this.VPU},VM:{this.VM}" LabelFontARGB="0" ReferenceObjectUID="6fca85a883d242489da4d5ce307e410d" />
+      </Labels>
+    </NodeObjectInfo>
+    <NodeObjectInfo UID="20afdb614c2c4456bcfd90135f2fcd3d" Name="NODE1" Alias="" Info="" CoreModelUID="b42070170b7846818a5f17b41b751a99" Visible="true" FillARGB="0">
+      <Labels>
+        <LabelInfo xsi:type="ObjectLabelInfo" UID="ced7bb4878594c01846c5ace18546650" Name="ENO.NODE1.Label_0" X="190976" Y="-31488" Width="265" Height="70" XLOFF="355" YLOFF="123" KeepAspectRatio="false" Visible="true" showIcons="false" LabelType="Text" LabelInfo="Name:{this.Name}, VPU{this.VPU},VM:{this.VM}" LabelFontARGB="0" ReferenceObjectUID="20afdb614c2c4456bcfd90135f2fcd3d" />
+      </Labels>
+    </NodeObjectInfo>
+    <NodeObjectInfo UID="ca358a56e71349a4ae6be50b3fc422a3" Name="NODE2" Alias="" Info="" CoreModelUID="9b046e3155bd436da70fabaa958ed3eb" Visible="true" FillARGB="0">
+      <Labels>
+        <LabelInfo xsi:type="ObjectLabelInfo" UID="6a9b44a32e8349ec927774d9cae8f16d" Name="ENO.NODE2.Label_0" X="179712" Y="60160" Width="286" Height="70" XLOFF="311" YLOFF="-40" KeepAspectRatio="false" Visible="true" showIcons="false" LabelType="Text" LabelInfo="Name:{this.Name}, VPU{this.VPU},VM:{this.VM}" LabelFontARGB="0" ReferenceObjectUID="ca358a56e71349a4ae6be50b3fc422a3" />
+      </Labels>
+    </NodeObjectInfo>
+    <NodeObjectInfo UID="d5fd403b58ce4b4e9634f972d180711f" Name="NODE4" Alias="" Info="" CoreModelUID="01bc5e57c14146a0aab64ad6fb765ca0" Visible="true" FillARGB="0">
+      <Labels />
+    </NodeObjectInfo>
+    <NodeObjectInfo UID="3460db9d67444abeb736e6ad82b2599c" Name="NODE3" Alias="" Info="" CoreModelUID="390b9e924e174e479687c3a8ce3b995e" Visible="true" FillARGB="0">
+      <Labels>
+        <LabelInfo xsi:type="ObjectLabelInfo" UID="f7da300103d54e02a9b342e2d3917914" Name="ENO.NODE3.Label_0" X="-36096" Y="59392" Width="265" Height="70" XLOFF="-141" YLOFF="-37" KeepAspectRatio="false" Visible="true" showIcons="false" LabelType="Text" LabelInfo="Name:{this.Name}, VPU{this.VPU},VM:{this.VM}" LabelFontARGB="0" ReferenceObjectUID="3460db9d67444abeb736e6ad82b2599c" />
+      </Labels>
+    </NodeObjectInfo>
+  </Nodes>
+  <Branches>
+    <BranchObjectInfo UID="721612ffcb4b4464a9193bc59cb3eeb5" Name="LINE0" Alias="" Info="" CoreModelUID="73a0954858024961ad5280695d265448" Visible="true" FromUID="6fca85a883d242489da4d5ce307e410d" ToUID="20afdb614c2c4456bcfd90135f2fcd3d">
+      <Labels>
+        <LabelInfo xsi:type="ObjectLabelInfo" UID="ebffd284b58340768c8048240ac1a9f0" Name="LI.LINE0.Label_0" X="130304" Y="-48128" Width="508" Height="70" XLOFF="313" YLOFF="188" KeepAspectRatio="false" Visible="true" showIcons="false" LabelType="Text" LabelInfo="Name:{this.Name},IT{this.IT},PL:{this.PL},QL:{this.QL},LLI:{this.LLI},LLS:{this.LLS}" LabelFontARGB="0" ReferenceObjectUID="721612ffcb4b4464a9193bc59cb3eeb5" />
+      </Labels>
+    </BranchObjectInfo>
+    <BranchObjectInfo UID="56306873c5964be4969baf55678090f5" Name="LINE1" Alias="" Info="" CoreModelUID="51d95eb67a9749028e57ef8168c51414" Visible="true" FromUID="20afdb614c2c4456bcfd90135f2fcd3d" ToUID="ca358a56e71349a4ae6be50b3fc422a3">
+      <Labels>
+        <LabelInfo xsi:type="ObjectLabelInfo" UID="a9b1ab73e4dd4b869f68cef5f0390974" Name="LI.LINE1.Label_0" X="191744" Y="57856" Width="508" Height="70" XLOFF="358" YLOFF="-128" KeepAspectRatio="false" Visible="true" showIcons="false" LabelType="Text" LabelInfo="Name:{this.Name},IT{this.IT},PL:{this.PL},QL:{this.QL},LLI:{this.LLI},LLS:{this.LLS}" LabelFontARGB="0" ReferenceObjectUID="56306873c5964be4969baf55678090f5" />
+      </Labels>
+    </BranchObjectInfo>
+    <BranchObjectInfo UID="3438055b3ddb4cc789b0cfa6402c7dc1" Name="LINE2" Alias="" Info="" CoreModelUID="b3acb930e0a54d8ca4d052fb01aca740" Visible="true" FromUID="6fca85a883d242489da4d5ce307e410d" ToUID="d5fd403b58ce4b4e9634f972d180711f">
+      <Labels>
+        <LabelInfo xsi:type="ObjectLabelInfo" UID="8b7eb7212dc24ea59851a1224d1ac38c" Name="LI.LINE2.Label_0" X="-16128" Y="-83968" Width="483" Height="70" XLOFF="-63" YLOFF="230" KeepAspectRatio="false" Visible="true" showIcons="false" LabelType="Text" LabelInfo="Name:{this.Name},IT{this.IT},PL:{this.PL},QL:{this.QL},LLI:{this.LLI},LLS:{this.LLS}" LabelFontARGB="0" ReferenceObjectUID="3438055b3ddb4cc789b0cfa6402c7dc1" />
+      </Labels>
+    </BranchObjectInfo>
+    <BranchObjectInfo UID="42d7a1f64107451e97f9c2490dde356f" Name="LINE3" Alias="" Info="" CoreModelUID="3b491a564e7f4c50a03b721e71ab5a8d" Visible="true" FromUID="6fca85a883d242489da4d5ce307e410d" ToUID="3460db9d67444abeb736e6ad82b2599c">
+      <Labels>
+        <LabelInfo xsi:type="ObjectLabelInfo" UID="65a95c9db1a948da9ed18eefa0c48598" Name="LI.LINE3.Label_0" X="-14080" Y="68096" Width="494" Height="38" XLOFF="-55" YLOFF="-168" KeepAspectRatio="false" Visible="true" showIcons="false" LabelType="Text" LabelInfo="Name:{this.Name},IT{this.IT},PL:{this.PL},QL:{this.QL},LLI:{this.LLI},LLS:{this.LLS}" LabelFontARGB="0" ReferenceObjectUID="42d7a1f64107451e97f9c2490dde356f" />
+      </Labels>
+    </BranchObjectInfo>
+    <BranchObjectInfo UID="4e3c8fcab71142a3a2e2f08f0e4a4599" Name="LINE4" Alias="" Info="" CoreModelUID="db12bbdbbf27424e84b5e893992a2581" Visible="true" FromUID="3460db9d67444abeb736e6ad82b2599c" ToUID="ca358a56e71349a4ae6be50b3fc422a3">
+      <Labels>
+        <LabelInfo xsi:type="ObjectLabelInfo" UID="bca94e96d4734bb596663326dc4fe0af" Name="LI.LINE4.Label_0" X="95744" Y="66816" Width="508" Height="70" XLOFF="178" YLOFF="-66" KeepAspectRatio="false" Visible="true" showIcons="false" LabelType="Text" LabelInfo="Name:{this.Name},IT{this.IT},PL:{this.PL},QL:{this.QL},LLI:{this.LLI},LLS:{this.LLS}" LabelFontARGB="0" ReferenceObjectUID="4e3c8fcab71142a3a2e2f08f0e4a4599" />
+      </Labels>
+    </BranchObjectInfo>
+  </Branches>
+  <Externals>
+    <ExternalObjectInfo UID="f2542077768741b881b07888257b6fbf" Name="DEMAND1" Alias="" Info="" CoreModelUID="02ed524e6d1a48479cc93ecb98881021" Visible="true" ParentNodeUID="ca358a56e71349a4ae6be50b3fc422a3">
+      <Labels>
+        <LabelInfo xsi:type="ObjectLabelInfo" UID="7b8714802e554ca8af309fdd15d0868d" Name="EDEM.DEMAND1.Label_0" X="101376" Y="-24576" Width="562" Height="70" XLOFF="5" YLOFF="291" KeepAspectRatio="false" Visible="true" showIcons="false" LabelType="Text" LabelInfo="Name:{this.Name},PMAXDEF:{this.PMAXDEF},PSET:{this.PSET},VMSET:{this.VMSET},P:{this.P},Q:{this.Q}" LabelFontARGB="-65536" ReferenceObjectUID="f2542077768741b881b07888257b6fbf" />
+      </Labels>
+    </ExternalObjectInfo>
+    <ExternalObjectInfo UID="53420831f77946a28521c4bfc378443d" Name="NG_GEN2" Alias="" Info="" CoreModelUID="ecb9251320074e31b340201ca2168146" Visible="true" ParentNodeUID="20afdb614c2c4456bcfd90135f2fcd3d">
+      <Labels>
+        <LabelInfo xsi:type="ObjectLabelInfo" UID="f80e1def14b0484b9a9a19a503bceac4" Name="XGEN.NG_GEN2.Label_0" X="218624" Y="7424" Width="553" Height="70" XLOFF="463" YLOFF="-29" KeepAspectRatio="false" Visible="true" showIcons="false" LabelType="Text" LabelInfo="Name:{this.Name},PMAXDEF:{this.PMAXDEF},PSET:{this.PSET},VMSET:{this.VMSET},P:{this.P},Q:{this.Q}" LabelFontFamily="Microsoft Sans Serif" LabelFontSize="8.25" LabelFontStyle="Regular" LabelFontARGB="0" ReferenceObjectUID="53420831f77946a28521c4bfc378443d" />
+      </Labels>
+    </ExternalObjectInfo>
+    <ExternalObjectInfo UID="6f95f210a8fc4b55a4da96d32192ee7c" Name="NG_GEN1" Alias="" Info="" CoreModelUID="5bd9ad52c7be4ac09cc5d427b3865bbf" Visible="true" ParentNodeUID="3460db9d67444abeb736e6ad82b2599c">
+      <Labels>
+        <LabelInfo xsi:type="ObjectLabelInfo" UID="347cd6a9d042438f975cf93d1e3552fe" Name="XGEN.NG_GEN1.Label_0" X="-53760" Y="-512" Width="133" Height="70" XLOFF="-210" YLOFF="197" KeepAspectRatio="false" Visible="true" showIcons="false" LabelType="Text" LabelInfo="ID: {this.ID}&#xD;&#xA;Name: {this.Name}&#xD;&#xA;Info: {this.Info}" LabelFontARGB="0" ReferenceObjectUID="6f95f210a8fc4b55a4da96d32192ee7c" />
+        <LabelInfo xsi:type="ObjectLabelInfo" UID="1c098a0531e947cbb46dbaa8972db5d5" Name="XGEN.NG_GEN1.Label_1" X="-6912" Y="67072" Width="569" Height="70" XLOFF="-27" YLOFF="-67" KeepAspectRatio="false" Visible="true" showIcons="false" LabelType="Text" LabelInfo="Name:{this.Name},PMAXDEF:{this.PMAXDEF},PSET:{this.PSET},VMSET:{this.VMSET},P:{this.P},Q:{this.Q}" LabelFontFamily="Microsoft Sans Serif" LabelFontSize="8.25" LabelFontStyle="Regular" LabelFontARGB="0" ReferenceObjectUID="6f95f210a8fc4b55a4da96d32192ee7c" />
+        <LabelInfo xsi:type="ObjectLabelInfo" UID="ac1f43e748ef4341bea5ba28eae5a299" Name="XGEN.NG_GEN1.Label_2" X="-51712" Y="40704" Width="133" Height="70" XLOFF="-202" YLOFF="36" KeepAspectRatio="false" Visible="true" showIcons="false" LabelType="Text" LabelInfo="ID: {this.ID}&#xD;&#xA;Name: {this.Name}&#xD;&#xA;Info: {this.Info}" LabelFontARGB="0" ReferenceObjectUID="6f95f210a8fc4b55a4da96d32192ee7c" />
+      </Labels>
+    </ExternalObjectInfo>
+    <ExternalObjectInfo UID="318f9bea88904b7e99ee749dd57173a6" Name="WIND_GEN3" Alias="" Info="" CoreModelUID="e1c4aa2338bc410981f61802e615959e" Visible="true" ParentNodeUID="d5fd403b58ce4b4e9634f972d180711f">
+      <Labels>
+        <LabelInfo xsi:type="ObjectLabelInfo" UID="76fc0dfdbabd445bb5ef0413b11a87df" Name="WIND.WIND_GEN3.Label_0" X="90880" Y="-50176" Width="149" Height="70" XLOFF="355" YLOFF="1" KeepAspectRatio="false" Visible="true" showIcons="false" LabelType="Text" LabelInfo="ID: {this.ID}&#xD;&#xA;Name: {this.Name}&#xD;&#xA;Info: {this.Info}" LabelFontARGB="0" ReferenceObjectUID="318f9bea88904b7e99ee749dd57173a6" />
+        <LabelInfo xsi:type="ObjectLabelInfo" UID="28d093de347944b6bca111e7738b923b" Name="WIND.WIND_GEN3.Label_1" X="768" Y="13568" Width="542" Height="70" XLOFF="3" YLOFF="-248" KeepAspectRatio="false" Visible="true" showIcons="false" LabelType="Text" LabelInfo="Name:{this.Name},PMAXDEF:{this.PMAXDEF},PSET:{this.PSET},VMSET:{this.VMSET},P:{this.P},Q:{this.Q}" LabelFontFamily="Microsoft Sans Serif" LabelFontSize="8.25" LabelFontStyle="Regular" LabelFontARGB="0" ReferenceObjectUID="318f9bea88904b7e99ee749dd57173a6" />
+      </Labels>
+    </ExternalObjectInfo>
+  </Externals>
+</NetworkInfo>

@@ -1,0 +1,77 @@
+<?xml version="1.0"?>
+<ElectricNetInfo xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" UID="981f6919061b4ea8b2f584f451aaf4e3" Info="" Info2="" Info3="" Constant="0" Constant2="0" Constant3="0" ModelName="ENET_TUTORIAL" TimeCreated="2026-12-23T08:39:07.2729943+00:00" TimeModified="2026-12-28T12:50:10.7339243+00:00" Version="3.9.11.9" NodeSize="1.1" LineSize="2" Arrowsize="0.5" CRSType="NONE" DefDiscountRate="0" BaseS="100" BaseF="60" TFSize="1.2">
+  <Units />
+  <Constraints />
+  <Nodes>
+    <NodeInfo xsi:type="ElectricNodeInfo" UID="1e177027d627493a8e84302ef5ffae2d" Info="" Info2="" Info3="" Constant="0" Constant2="0" Constant3="0" Name="NODE0" Alias="" InServiceDef="True" Visible="true" ZoneName="ZONE1" H="0" X="0" Y="0" BaseV="230" VMAXDEF="1.05" VMINDEF="0.95" VMREFDEF="1" VAREFDEF="0">
+      <Groups />
+    </NodeInfo>
+    <NodeInfo xsi:type="ElectricNodeInfo" UID="b42070170b7846818a5f17b41b751a99" Info="" Info2="" Info3="" Constant="0" Constant2="0" Constant3="0" Name="NODE1" Alias="" InServiceDef="True" Visible="true" ZoneName="ZONE1" H="0" X="100000" Y="0" BaseV="230" VMAXDEF="1.05" VMINDEF="0.95" VMREFDEF="1" VAREFDEF="0">
+      <Groups />
+    </NodeInfo>
+    <NodeInfo xsi:type="ElectricNodeInfo" UID="9b046e3155bd436da70fabaa958ed3eb" Info="" Info2="" Info3="" Constant="0" Constant2="0" Constant3="0" Name="NODE2" Alias="" InServiceDef="True" Visible="true" ZoneName="ZONE1" H="0" X="100000" Y="50000" BaseV="230" VMAXDEF="1.05" VMINDEF="0.95" VMREFDEF="1" VAREFDEF="0">
+      <Groups />
+    </NodeInfo>
+    <NodeInfo xsi:type="ElectricNodeInfo" UID="01bc5e57c14146a0aab64ad6fb765ca0" Info="" Info2="" Info3="" Constant="0" Constant2="0" Constant3="0" Name="NODE4" Alias="" InServiceDef="True" Visible="true" ZoneName="ZONE1" H="0" X="0" Y="-50000" BaseV="230" VMAXDEF="1.05" VMINDEF="0.95" VMREFDEF="1" VAREFDEF="0">
+      <Groups />
+    </NodeInfo>
+    <NodeInfo xsi:type="ElectricNodeInfo" UID="390b9e924e174e479687c3a8ce3b995e" Info="" Info2="" Info3="" Constant="0" Constant2="0" Constant3="0" Name="NODE3" Alias="" InServiceDef="True" Visible="true" ZoneName="ZONE1" H="0" X="0" Y="50000" BaseV="230" VMAXDEF="1.05" VMINDEF="0.95" VMREFDEF="1" VAREFDEF="0">
+      <Groups />
+    </NodeInfo>
+  </Nodes>
+  <Externals>
+    <ExternalInfo xsi:type="ElectricDemandInfo" UID="02ed524e6d1a48479cc93ecb98881021" Info="" Info2="" Info3="" Constant="0" Constant2="0" Constant3="0" Name="DEMAND1" Alias="" InServiceDef="True" Visible="true" NodeUID="9b046e3155bd436da70fabaa958ed3eb" RatedV="NaN" RatedS="NaN" PREFDEF="0" QREFDEF="0" PSETDEF="0" PSETPRCDEF="2000" QMAXDEF="INF" QMINDEF="-INF" PMAXDEF="INF" PMAXPRCDEF="INF" PMINDEF="0" PMINPRCDEF="INF" PWF="1" PWFType="ind" LoadType="Wye">
+      <Groups />
+    </ExternalInfo>
+    <ExternalInfo xsi:type="GenericGeneratorInfo" UID="ecb9251320074e31b340201ca2168146" Info="" Info2="" Info3="" Constant="0" Constant2="0" Constant3="0" Name="NG_GEN2" Alias="" InServiceDef="True" Visible="true" NodeUID="b42070170b7846818a5f17b41b751a99" RatedV="NaN" RatedS="NaN" PREFDEF="0" QREFDEF="0" PSETDEF="0" PSETPRCDEF="2000" QMAXDEF="160" QMINDEF="-160" PMAXDEF="250" PMAXPRCDEF="INF" PMINDEF="30" PMINPRCDEF="INF" GenType="NONE" PFSETDEF="20" CalcDefault="SELECT" MaxUpRampDef="INF" MaxDownRampDef="INF" VOMPriceDef="0" C0DEF="0" C1DEF="0" C2DEF="0" VMSETDEF="1.03" RRSE="0" XXSE="0" RRN="0" XXN="0" RMINDEF="0" RMAXDEF="INF">
+      <Groups />
+    </ExternalInfo>
+    <ExternalInfo xsi:type="GenericGeneratorInfo" UID="5bd9ad52c7be4ac09cc5d427b3865bbf" Info="" Info2="" Info3="" Constant="0" Constant2="0" Constant3="0" Name="NG_GEN1" Alias="" InServiceDef="True" Visible="true" NodeUID="390b9e924e174e479687c3a8ce3b995e" RatedV="NaN" RatedS="NaN" PREFDEF="0" QREFDEF="0" PSETDEF="0" PSETPRCDEF="2000" QMAXDEF="200" QMINDEF="-200" PMAXDEF="250" PMAXPRCDEF="INF" PMINDEF="90" PMINPRCDEF="INF" GenType="NONE" PFSETDEF="80" CalcDefault="SELECT" MaxUpRampDef="INF" MaxDownRampDef="INF" VOMPriceDef="0" C0DEF="0" C1DEF="0" C2DEF="0" VMSETDEF="1.01" RRSE="0" XXSE="0" RRN="0" XXN="0" RMINDEF="0" RMAXDEF="INF">
+      <Groups />
+    </ExternalInfo>
+    <ExternalInfo xsi:type="WindGeneratorInfo" UID="e1c4aa2338bc410981f61802e615959e" Info="" Info2="" Info3="" Constant="0" Constant2="0" Constant3="0" Name="WIND_GEN3" Alias="" InServiceDef="True" Visible="true" NodeUID="01bc5e57c14146a0aab64ad6fb765ca0" RatedV="NaN" RatedS="NaN" PREFDEF="0" QREFDEF="0" PSETDEF="0" PSETPRCDEF="2000" QMAXDEF="INF" QMINDEF="-INF" PMAXDEF="80" PMAXPRCDEF="INF" PMINDEF="0" PMINPRCDEF="INF" GenType="WIND" PFSETDEF="0" CalcDefault="SELECT" MaxUpRampDef="INF" MaxDownRampDef="INF" VOMPriceDef="0" C0DEF="0" C1DEF="0" C2DEF="0" Lat="0" Long="0" Losses="14.08" QSETDEF="0" WTPCName="" HubHeight="100">
+      <Groups />
+    </ExternalInfo>
+  </Externals>
+  <Branches>
+    <BranchInfo xsi:type="ElectricLineInfo" UID="73a0954858024961ad5280695d265448" Info="" Info2="" Info3="" Constant="0" Constant2="0" Constant3="0" Name="LINE0" Alias="" InServiceDef="True" Visible="true" FromUID="1e177027d627493a8e84302ef5ffae2d" ToUID="b42070170b7846818a5f17b41b751a99" SubName="SUB_0" SymbolFillColorARGB="-65536" DrawLine="false" N="1" CalcImp="true" RRDEF="0" XXDEF="0" BBDEF="0" IMAXDEF="1150" PMAXDEF="INF" PMAXPRCDEF="INF" PMAXREVDEF="INF" PMAXREVPRCDEF="INF" SMAXDEF="250" HurdlePriceDef="0" HurdlePriceRevDef="0" RatedS="NaN" RRL="4.2000000000000004E-05" RR0L="0" RR0DEF="0" XXL="0.000275" XX0L="0" XX0DEF="0" BBL="0" BB0L="0" BB0DEF="0" L="100000" RatedV="NaN" PhasesInUse="ABC">
+      <Groups />
+      <Vertices />
+    </BranchInfo>
+    <BranchInfo xsi:type="ElectricLineInfo" UID="51d95eb67a9749028e57ef8168c51414" Info="" Info2="" Info3="" Constant="0" Constant2="0" Constant3="0" Name="LINE1" Alias="" InServiceDef="True" Visible="true" FromUID="b42070170b7846818a5f17b41b751a99" ToUID="9b046e3155bd436da70fabaa958ed3eb" SubName="SUB_0" SymbolFillColorARGB="-65536" DrawLine="false" N="1" CalcImp="true" RRDEF="0" XXDEF="0" BBDEF="0" IMAXDEF="1150" PMAXDEF="INF" PMAXPRCDEF="INF" PMAXREVDEF="INF" PMAXREVPRCDEF="INF" SMAXDEF="250" HurdlePriceDef="0" HurdlePriceRevDef="0" RatedS="NaN" RRL="4.2000000000000004E-05" RR0L="0" RR0DEF="0" XXL="0.000275" XX0L="0" XX0DEF="0" BBL="0" BB0L="0" BB0DEF="0" L="50000" RatedV="NaN" PhasesInUse="ABC">
+      <Groups />
+      <Vertices />
+    </BranchInfo>
+    <BranchInfo xsi:type="ElectricLineInfo" UID="b3acb930e0a54d8ca4d052fb01aca740" Info="" Info2="" Info3="" Constant="0" Constant2="0" Constant3="0" Name="LINE2" Alias="" InServiceDef="True" Visible="true" FromUID="1e177027d627493a8e84302ef5ffae2d" ToUID="01bc5e57c14146a0aab64ad6fb765ca0" SubName="SUB_0" SymbolFillColorARGB="-65536" DrawLine="false" N="1" CalcImp="true" RRDEF="0" XXDEF="0" BBDEF="0" IMAXDEF="1150" PMAXDEF="INF" PMAXPRCDEF="INF" PMAXREVDEF="INF" PMAXREVPRCDEF="INF" SMAXDEF="250" HurdlePriceDef="0" HurdlePriceRevDef="0" RatedS="NaN" RRL="4.2000000000000004E-05" RR0L="0" RR0DEF="0" XXL="0.000275" XX0L="0" XX0DEF="0" BBL="0" BB0L="0" BB0DEF="0" L="50000" RatedV="NaN" PhasesInUse="ABC">
+      <Groups />
+      <Vertices />
+    </BranchInfo>
+    <BranchInfo xsi:type="ElectricLineInfo" UID="3b491a564e7f4c50a03b721e71ab5a8d" Info="" Info2="" Info3="" Constant="0" Constant2="0" Constant3="0" Name="LINE3" Alias="" InServiceDef="True" Visible="true" FromUID="1e177027d627493a8e84302ef5ffae2d" ToUID="390b9e924e174e479687c3a8ce3b995e" SubName="SUB_0" SymbolFillColorARGB="-65536" DrawLine="false" N="1" CalcImp="true" RRDEF="0" XXDEF="0" BBDEF="0" IMAXDEF="1150" PMAXDEF="INF" PMAXPRCDEF="INF" PMAXREVDEF="INF" PMAXREVPRCDEF="INF" SMAXDEF="250" HurdlePriceDef="0" HurdlePriceRevDef="0" RatedS="NaN" RRL="4.2000000000000004E-05" RR0L="0" RR0DEF="0" XXL="0.000275" XX0L="0" XX0DEF="0" BBL="0" BB0L="0" BB0DEF="0" L="50000" RatedV="NaN" PhasesInUse="ABC">
+      <Groups />
+      <Vertices />
+    </BranchInfo>
+    <BranchInfo xsi:type="ElectricLineInfo" UID="db12bbdbbf27424e84b5e893992a2581" Info="" Info2="" Info3="" Constant="0" Constant2="0" Constant3="0" Name="LINE4" Alias="" InServiceDef="True" Visible="true" FromUID="390b9e924e174e479687c3a8ce3b995e" ToUID="9b046e3155bd436da70fabaa958ed3eb" SubName="SUB_0" SymbolFillColorARGB="-65536" DrawLine="false" N="1" CalcImp="true" RRDEF="0" XXDEF="0" BBDEF="0" IMAXDEF="1150" PMAXDEF="INF" PMAXPRCDEF="INF" PMAXREVDEF="INF" PMAXREVPRCDEF="INF" SMAXDEF="250" HurdlePriceDef="0" HurdlePriceRevDef="0" RatedS="NaN" RRL="4.2000000000000004E-05" RR0L="0" RR0DEF="0" XXL="0.000275" XX0L="0" XX0DEF="0" BBL="0" BB0L="0" BB0DEF="0" L="100000" RatedV="NaN" PhasesInUse="ABC">
+      <Groups />
+      <Vertices />
+    </BranchInfo>
+  </Branches>
+  <Subs>
+    <SubInfo xsi:type="ElectricSubInfo" UID="803f116e3b6d4a6f819a97c7b7aa2f47" Info="" Info2="" Info3="" Constant="0" Constant2="0" Constant3="0" Name="SUB_0" />
+  </Subs>
+  <Zones>
+    <ZoneInfo xsi:type="ElectricZoneInfo" UID="639ef23f065d429da359a68b8e134175" Info="" Info2="" Info3="" Constant="0" Constant2="0" Constant3="0" Name="ZONE1" />
+  </Zones>
+  <Groups />
+  <Fuels />
+  <HydroPlants />
+  <AncillaryServices />
+  <Contingencies>
+    <ContingencyInfo UID="0caf3ae269124c30b233df296d3758c1" Info="" Info2="" Info3="" Constant="0" Constant2="0" Constant3="0" Name="DEFAULT" Alias="" InServiceDef="True">
+      <Groups />
+      <ContingencyElements />
+      <MonitoredBranches />
+    </ContingencyInfo>
+  </Contingencies>
+  <WindTurbinePowerCurves />
+  <FuelConsumptionCurves />
+</ElectricNetInfo>

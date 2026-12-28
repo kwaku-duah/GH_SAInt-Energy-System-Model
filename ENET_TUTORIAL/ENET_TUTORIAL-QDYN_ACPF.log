@@ -1,0 +1,15 @@
+2026-12-28 12:20:27 [INFO] SAInt 3.9.11.9 - Starting QuasiDynamicACPF simulation at 28/12/2026 12:20
+2026-12-28 12:20:32 [INFO] Scenario QDYN_ACPF of type QuasiDynamicACPF has 24 steps of 60 minutes to 24 hours from 01/12/2026 00:00 to 02/12/2026 00:00
+2026-12-28 12:20:32 [INFO] Active Power Compensation Mode: PART
+2026-12-28 12:20:32 [INFO] Voltage Control Mode: Normal
+2026-12-28 12:20:32 [INFO] Switch Participation: False
+2026-12-28 12:20:32 [INFO] Light Loading: No
+2026-12-28 12:20:32 [INFO] Flat start: ENO.%.VM = 1 [p.u] | ENO.%.VA = 0 [deg]
+2026-12-28 12:20:33 [INFO] There are 1 isolated network area(s).
+2026-12-28 12:20:33 [INFO] Meshed (isolated area with 5 Node(s), 4 External(s) and ENO.NODE0 setting voltage angle) total generation range 120 [MW] -- 580 [MW] , total demand 150 [MW]
+2026-12-28 12:20:33 [INFO] Active are 5 Nodes, 5 Lines, 0 Transformers, 3 Generators, 0 Storages, 0 Shunts, 1 Demands, 0 Pumped hydro storages And 0 Prosumers.
+2026-12-28 12:20:34 [INFO] All time steps converged successfully.
+2026-12-28 12:20:35 [INFO] Simulation with 23 timesteps.
+2026-12-28 12:20:35 [INFO] Total 96 iterations with on average   3.84 iterations per time step.
+2026-12-28 12:20:35 [INFO] Total computing time [sec]: 3.897
+2026-12-28 12:20:35 [INFO] QuasiDynamicACPF simulation completed.

@@ -1,0 +1,101 @@
+<?xml version="1.0"?>
+<ScenarioInfo xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" UID="2942129026344a458176a024bc0e73a8" SceName="QDYN_ACPF" SceType="QuasiDynamicACPF" SolverStatus="Solved" InitialState="NONE" StartTime="2026-12-01T00:00:00" EndTime="2026-12-02T00:00:00" Info="" NetType="ELECTRIC" NetName="ENET_TUTORIAL" NetFilePath="C:\Users\Kwaku Duah\Desktop\ENCOORD\Electric Network\ENET_TUTORIAL\ENET_TUTORIAL.enet" Version="3.9.11.9" TimeCreated="2026-12-27T20:53:25.6586844+00:00" TimeModified="2026-12-28T12:50:10.6087958+00:00" FilePath="C:\Users\Kwaku Duah\Desktop\ENCOORD\Electric Network\ENET_TUTORIAL\QDYN_ACPF.esce" ChartStartTime="2026-12-01T01:00:00" ChartTimeStep="3600" ChartEndTime="2026-12-02T00:00:00" TimeHorizon="0" TimeStep="3600" TimeLookAhead="NaN" TimeStepLookAhead="NaN" UsePrfStartTime="true" GlobalProfileStartTime="2026-12-01T00:00:00" AverageFlowProfiles="false" ResidualTolerance="1E-05" MaxResidualIterations="50" MaxTransformerTapIterations="10" MaxSwitchedShuntStepIterations="10" ControlResidualTolerance="1" TransformerTapResidualTolerance="1" SwitchedShuntStepResidualTolerance="1" SwitchParticipationResidualTolerance="1E-05" SlopeFactorResidualTolerance="1" MaxControlIterations="10" OptimizationSolverEngine="Gurobi" OptimizationProblemType="MIP" LinearSolverEngine="SparseLU" SolverTimeLimit="3600" RelativeMipGap="0.001" AbsoluteMipGap="1000000" WriteLPFile="false" WriteLESFile="false" SoftMemLimit="INF" PreSolve="-1" AggFill="-1" IntegralityFocus="1" NumericFocus="1" MIPFocus="0" Seed="0" Threads="0" ImproveStartGap="0" Heuristics="0.05" OutputFlag="1" ScaleFlag="-1" Method="-1" LightLoadingResidualTolerance="1" LightLoadingSteps="0" LightLoadingStartFactor="0.3" WarmStart="NO" WarmStartInput="ALL" SwitchParticipation="false" VoltageControlMode="Normal" MinSlopedSoftLimit="0" MinSlopeFactor="0" StartSlopeFactor="0.05" SensitivityFactorThreshold="1E-05">
+  <ScenarioEvents>
+    <ScenarioEventInfo Active="true" Info="" StartTime="2026-12-01T01:00:00" ObjPar="PSET" ObjVal="1" UnitName="MW" EvalType="NONE" ProfileName="PRF_DEM" UsePrfStartTime="false" PrfStartTime="2026-12-01T01:00:00" InterpolatePrf="true" AveragePrf="false" UID="02ed524e6d1a48479cc93ecb98881021" />
+    <ScenarioEventInfo Active="true" Info="" StartTime="2026-12-01T01:00:00" ObjPar="PSET" ObjVal="1" UnitName="MW" EvalType="NONE" ProfileName="PRF_WIND" UsePrfStartTime="false" PrfStartTime="2026-12-01T01:00:00" InterpolatePrf="true" AveragePrf="false" UID="e1c4aa2338bc410981f61802e615959e" />
+    <ScenarioEventInfo Active="true" Info="" StartTime="2026-12-01T00:00:00" ObjPar="QSET" ObjVal="0" UnitName="MVAr" EvalType="NONE" UsePrfStartTime="false" PrfStartTime="2026-12-01T00:00:00" InterpolatePrf="true" AveragePrf="false" UID="e1c4aa2338bc410981f61802e615959e" />
+    <ScenarioEventInfo Active="true" Info="" StartTime="2026-12-01T01:00:00" ObjPar="PSET" ObjVal="0" UnitName="MW" EvalType="NONE" UsePrfStartTime="false" PrfStartTime="2026-12-01T00:00:00" InterpolatePrf="true" AveragePrf="false" UID="ecb9251320074e31b340201ca2168146" />
+    <ScenarioEventInfo Active="true" Info="" StartTime="2026-12-01T01:00:00" ObjPar="PSET" ObjVal="1" UnitName="MW" EvalType="NONE" UsePrfStartTime="false" PrfStartTime="2026-12-01T00:00:00" InterpolatePrf="true" AveragePrf="false" UID="5bd9ad52c7be4ac09cc5d427b3865bbf" />
+    <ScenarioEventInfo Active="true" Info="" StartTime="2026-12-01T01:00:00" ObjPar="PFSET" ObjVal="1" UnitName="ND" EvalType="NONE" UsePrfStartTime="false" PrfStartTime="2026-12-01T00:00:00" InterpolatePrf="true" AveragePrf="false" UID="5bd9ad52c7be4ac09cc5d427b3865bbf" />
+    <ScenarioEventInfo Active="true" Info="" StartTime="2026-12-01T01:00:00" ObjPar="PFSET" ObjVal="1" UnitName="ND" EvalType="NONE" UsePrfStartTime="false" PrfStartTime="2026-12-01T00:00:00" InterpolatePrf="true" AveragePrf="false" UID="ecb9251320074e31b340201ca2168146" />
+  </ScenarioEvents>
+  <Profiles>
+    <ProfileInfo UID="e009923a129347ca8ebd21f0c85ceaec" TimeStep="1" Name="PRF_DEM" PrflType="Deterministic" InterpolationType="Linear" DistributionType="Uniform" DurationType="Periodic" Sign="true" DevAtMean="true" DevAtMin="true" DevAtMax="true" UseBounds="false" UseBaseDev="false" MaxVal="INF" MinVal="-INF" BaseDev="0" DataSource="" UseSource="false" Info="">
+      <Data>
+        <DataEntryInfo Mean="162.5" Deviation="0" />
+        <DataEntryInfo Mean="150" Deviation="0" />
+        <DataEntryInfo Mean="137.5" Deviation="0" />
+        <DataEntryInfo Mean="125" Deviation="0" />
+        <DataEntryInfo Mean="125" Deviation="0" />
+        <DataEntryInfo Mean="137.5" Deviation="0" />
+        <DataEntryInfo Mean="150" Deviation="0" />
+        <DataEntryInfo Mean="175" Deviation="0" />
+        <DataEntryInfo Mean="200" Deviation="0" />
+        <DataEntryInfo Mean="212.5" Deviation="0" />
+        <DataEntryInfo Mean="200" Deviation="0" />
+        <DataEntryInfo Mean="187.5" Deviation="0" />
+        <DataEntryInfo Mean="187.5" Deviation="0" />
+        <DataEntryInfo Mean="200" Deviation="0" />
+        <DataEntryInfo Mean="212.5" Deviation="0" />
+        <DataEntryInfo Mean="237.5" Deviation="0" />
+        <DataEntryInfo Mean="250" Deviation="0" />
+        <DataEntryInfo Mean="237.5" Deviation="0" />
+        <DataEntryInfo Mean="212.5" Deviation="0" />
+        <DataEntryInfo Mean="187.5" Deviation="0" />
+        <DataEntryInfo Mean="170" Deviation="0" />
+      </Data>
+    </ProfileInfo>
+    <ProfileInfo UID="80cdddf78236499684d70e605464cab6" TimeStep="1" Name="PRF_WIND" PrflType="Deterministic" InterpolationType="Linear" DistributionType="Uniform" DurationType="Periodic" Sign="true" DevAtMean="true" DevAtMin="true" DevAtMax="true" UseBounds="false" UseBaseDev="false" MaxVal="INF" MinVal="-INF" BaseDev="0" DataSource="" UseSource="false" Info="">
+      <Data>
+        <DataEntryInfo Mean="12.5" Deviation="0" />
+        <DataEntryInfo Mean="6.25" Deviation="0" />
+        <DataEntryInfo Mean="0" Deviation="0" />
+        <DataEntryInfo Mean="0" Deviation="0" />
+        <DataEntryInfo Mean="0" Deviation="0" />
+        <DataEntryInfo Mean="6.25" Deviation="0" />
+        <DataEntryInfo Mean="0" Deviation="0" />
+        <DataEntryInfo Mean="18.75" Deviation="0" />
+        <DataEntryInfo Mean="12.5" Deviation="0" />
+        <DataEntryInfo Mean="6.25" Deviation="0" />
+        <DataEntryInfo Mean="18.75" Deviation="0" />
+        <DataEntryInfo Mean="25" Deviation="0" />
+        <DataEntryInfo Mean="37.5" Deviation="0" />
+        <DataEntryInfo Mean="50" Deviation="0" />
+        <DataEntryInfo Mean="25" Deviation="0" />
+        <DataEntryInfo Mean="18.75" Deviation="0" />
+        <DataEntryInfo Mean="37.5" Deviation="0" />
+        <DataEntryInfo Mean="12.5" Deviation="0" />
+        <DataEntryInfo Mean="6.25" Deviation="0" />
+        <DataEntryInfo Mean="31.25" Deviation="0" />
+        <DataEntryInfo Mean="25" Deviation="0" />
+        <DataEntryInfo Mean="12.5" Deviation="0" />
+        <DataEntryInfo Mean="25" Deviation="0" />
+        <DataEntryInfo Mean="19" Deviation="0" />
+      </Data>
+    </ProfileInfo>
+    <ProfileInfo UID="06996f2397d045a5ae29294c7ea69c87" TimeStep="1" Name="PRF_NG_GEN1" PrflType="Deterministic" InterpolationType="Linear" DistributionType="Uniform" DurationType="Periodic" Sign="true" DevAtMean="true" DevAtMin="true" DevAtMax="true" UseBounds="false" UseBaseDev="false" MaxVal="INF" MinVal="-INF" BaseDev="0" DataSource="" UseSource="false" Info="">
+      <Data>
+        <DataEntryInfo Mean="100" Deviation="0" />
+        <DataEntryInfo Mean="110" Deviation="0" />
+        <DataEntryInfo Mean="100" Deviation="0" />
+        <DataEntryInfo Mean="90" Deviation="0" />
+        <DataEntryInfo Mean="90" Deviation="0" />
+        <DataEntryInfo Mean="100" Deviation="0" />
+        <DataEntryInfo Mean="120" Deviation="0" />
+        <DataEntryInfo Mean="125" Deviation="0" />
+        <DataEntryInfo Mean="120" Deviation="0" />
+        <DataEntryInfo Mean="130" Deviation="0" />
+        <DataEntryInfo Mean="150" Deviation="0" />
+        <DataEntryInfo Mean="150" Deviation="0" />
+        <DataEntryInfo Mean="125" Deviation="0" />
+        <DataEntryInfo Mean="110" Deviation="0" />
+        <DataEntryInfo Mean="130.5" Deviation="0" />
+        <DataEntryInfo Mean="135.5" Deviation="0" />
+        <DataEntryInfo Mean="132.5" Deviation="0" />
+        <DataEntryInfo Mean="150" Deviation="0" />
+        <DataEntryInfo Mean="150" Deviation="0" />
+        <DataEntryInfo Mean="150" Deviation="0" />
+        <DataEntryInfo Mean="150" Deviation="0" />
+        <DataEntryInfo Mean="150" Deviation="0" />
+        <DataEntryInfo Mean="120" Deviation="0" />
+        <DataEntryInfo Mean="110.75" Deviation="0" />
+      </Data>
+    </ProfileInfo>
+    <ProfileInfo UID="4019967e27ba464eb3b398559575a4c6" TimeStep="1" Name="PRF_NG_GEN_2" PrflType="Deterministic" InterpolationType="Linear" DistributionType="Uniform" DurationType="Periodic" Sign="true" DevAtMean="true" DevAtMin="true" DevAtMax="true" UseBounds="false" UseBaseDev="false" MaxVal="INF" MinVal="-INF" BaseDev="0" DataSource="" UseSource="false" Info="">
+      <Data>
+        <DataEntryInfo Mean="1" Deviation="0" />
+        <DataEntryInfo Mean="1" Deviation="0" />
+      </Data>
+    </ProfileInfo>
+  </Profiles>
+</ScenarioInfo>
