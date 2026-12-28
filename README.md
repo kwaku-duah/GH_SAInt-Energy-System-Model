@@ -2,12 +2,6 @@
 
 `python build_ghana.py` rebuilds everything in `output/`.
 
-## SAInt import (not yet tested in SAInt)
-1. Gas network > Import > Shapefile. Import `saint_shp/pipelines_operating.shp` FIRST (CRS UTM 30N, metres).
-2. In the wizard map diameter (nominal DN, mm), length (km), p_upper (bar).
-3. Then add the point layers (supplies, plants, compressor, LNG).
-4. Import `pipelines_planned.shp` only for future scenarios.
-5. Link plants to the electric network using `gas_power_coupling.csv`.
 
 ## Sources
 - Ghana Gas tariff proposal 2026-2030 (PURC): https://www.purc.com.gh/attachment/554044-20250902090942.pdf
@@ -27,3 +21,10 @@
 ### Feature network
 digitise properly in QGIS.
 to be done in SAInt - Energy modelling software
+
+## SAInt import (not yet tested in SAInt as Electric Networks are still being built)
+1. Gas network > Import 
+2. In the wizard map diameter (nominal DN, mm), length (km), p_upper (bar).
+3. Then add the point layers (supplies, plants, compressor, LNG).
+4. Import `pipelines_planned.shp` only for future scenarios.
+5. Link plants to the electric network using `gas_power_coupling.csv`.
