@@ -1,0 +1,20 @@
+{
+"type": "FeatureCollection",
+"name": "powerplants",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "id": "PP_1", "node": "N_5", "node_name": "ABOADZE", "name": "TAPCO", "capacity": 330.0, "note": "" }, "geometry": { "type": "Point", "coordinates": [ -1.66, 4.97 ] } },
+{ "type": "Feature", "properties": { "id": "PP_2", "node": "N_5", "node_name": "ABOADZE", "name": "TICO", "capacity": 340.0, "note": "" }, "geometry": { "type": "Point", "coordinates": [ -1.66, 4.97 ] } },
+{ "type": "Feature", "properties": { "id": "PP_3", "node": "N_5", "node_name": "ABOADZE", "name": "Amandi", "capacity": 210.0, "note": "" }, "geometry": { "type": "Point", "coordinates": [ -1.66, 4.97 ] } },
+{ "type": "Feature", "properties": { "id": "PP_4", "node": "N_6", "node_name": "SEKONDI", "name": "Karpowership", "capacity": 470.0, "note": "" }, "geometry": { "type": "Point", "coordinates": [ -1.71, 4.94 ] } },
+{ "type": "Feature", "properties": { "id": "PP_5", "node": "N_13", "node_name": "KPONE", "name": "Sunon Asogli", "capacity": 560.0, "note": "" }, "geometry": { "type": "Point", "coordinates": [ 0.06, 5.69 ] } },
+{ "type": "Feature", "properties": { "id": "PP_6", "node": "N_13", "node_name": "KPONE", "name": "Cenpower", "capacity": 360.0, "note": "" }, "geometry": { "type": "Point", "coordinates": [ 0.06, 5.69 ] } },
+{ "type": "Feature", "properties": { "id": "PP_7", "node": "N_13", "node_name": "KPONE", "name": "KTPP", "capacity": 220.0, "note": "" }, "geometry": { "type": "Point", "coordinates": [ 0.06, 5.69 ] } },
+{ "type": "Feature", "properties": { "id": "PP_8", "node": "N_12", "node_name": "TEMA", "name": "TT1PP", "capacity": 110.0, "note": "" }, "geometry": { "type": "Point", "coordinates": [ 0.02, 5.66 ] } },
+{ "type": "Feature", "properties": { "id": "PP_9", "node": "N_12", "node_name": "TEMA", "name": "TT2PP", "capacity": 87.0, "note": "" }, "geometry": { "type": "Point", "coordinates": [ 0.02, 5.66 ] } },
+{ "type": "Feature", "properties": { "id": "PP_10", "node": "N_12", "node_name": "TEMA", "name": "AKSA (Tema listing)", "capacity": 370.0, "note": "check: relocation to Kumasi" }, "geometry": { "type": "Point", "coordinates": [ 0.02, 5.66 ] } },
+{ "type": "Feature", "properties": { "id": "PP_11", "node": "N_10", "node_name": "KUMASI", "name": "Anwomaso Thermal", "capacity": 250.0, "note": "" }, "geometry": { "type": "Point", "coordinates": [ -1.53, 6.7 ] } },
+{ "type": "Feature", "properties": { "id": "PP_12", "node": "N_10", "node_name": "KUMASI", "name": "AKSA Anwomaso", "capacity": null, "note": "online Dec 2025" }, "geometry": { "type": "Point", "coordinates": [ -1.53, 6.7 ] } },
+{ "type": "Feature", "properties": { "id": "PP_13", "node": "N_10", "node_name": "KUMASI", "name": "CENIT Anwomaso", "capacity": 110.0, "note": "relocated unit; check 2026 status" }, "geometry": { "type": "Point", "coordinates": [ -1.53, 6.7 ] } }
+]
+}

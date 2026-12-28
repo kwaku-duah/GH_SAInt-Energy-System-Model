@@ -1,0 +1,15 @@
+id,node,node_name,name,capacity,note
+PP_1,N_5,ABOADZE,TAPCO,330.0,
+PP_2,N_5,ABOADZE,TICO,340.0,
+PP_3,N_5,ABOADZE,Amandi,210.0,
+PP_4,N_6,SEKONDI,Karpowership,470.0,
+PP_5,N_13,KPONE,Sunon Asogli,560.0,
+PP_6,N_13,KPONE,Cenpower,360.0,
+PP_7,N_13,KPONE,KTPP,220.0,
+PP_8,N_12,TEMA,TT1PP,110.0,
+PP_9,N_12,TEMA,TT2PP,87.0,
+PP_10,N_12,TEMA,AKSA (Tema listing),370.0,check:
+PP_11,N_10,KUMASI,Anwomaso Thermal,250.0,
+PP_12,N_10,KUMASI,AKSA Anwomaso,,online Dec 2025
+PP_13,N_10,KUMASI,CENIT Anwomaso,110.0,new unit; 2026 status in Kumasi
+

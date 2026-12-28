@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "compressorstations",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "id": "CS_1", "node": "N_2", "name": "Anokyi compressor", "note": "in asset list; confirm in service" }, "geometry": { "type": "Point", "coordinates": [ -2.52, 4.98 ] } }
+]
+}
